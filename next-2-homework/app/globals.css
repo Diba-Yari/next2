@@ -1,0 +1,15 @@
+.nav {
+  display: flex;
+  gap: 1rem;
+  padding: 1rem;
+}
+
+.nav a {
+  text-decoration: none;
+  color: #444;
+}
+
+.nav a.active {
+  color: #0070f3;
+  border-bottom: 2px solid #cb00f3;
+}
